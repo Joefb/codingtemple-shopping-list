@@ -105,3 +105,9 @@ h1 {
   color: #a0aec0;
   background: #e2e8f0;
 }
+
+.completed {
+  text-decoration: line-through;
+  color: #a0aec0;
+  background: #e2e8f0;
+}
