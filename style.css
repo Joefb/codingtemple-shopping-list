@@ -1,0 +1,107 @@
+body {
+  background: #f7f9fa;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px 28px 24px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin-bottom: 24px;
+  color: #2d3748;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+#stats {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  color: #4a5568;
+  font-size: 1rem;
+}
+
+#item-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#item-input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+#item-input:focus {
+  border: 1.5px solid #3182ce;
+}
+
+#add-btn, #clear-completed {
+  padding: 10px 0;
+  border: none;
+  border-radius: 6px;
+  background: #3182ce;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-bottom: 4px;
+}
+
+#clear-completed {
+  background: #e53e3e;
+}
+
+#add-btn:hover {
+  background: #2563eb;
+}
+
+#clear-completed:hover {
+  background: #c53030;
+}
+
+#shopping-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0 0;
+  width: 100%;
+}
+
+#shopping-list li {
+  background: #f1f5f9;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  color: #2d3748;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: background 0.2s;
+}
+
+#shopping-list li.completed {
+  text-decoration: line-through;
+  color: #a0aec0;
+  background: #e2e8f0;
+}
